@@ -5,7 +5,7 @@ lastupdate: 2026-12-01
 tags: "Exchange Online"
 ---
 
-※ この記事は、[Announcing Public Preview: Exchange Online Admin API](https://techcommunity.microsoft.com/blog/exchange/announcing-public-preview-exchange-online-admin-api/4470562) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft 365 Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
+※ この記事は、[Announcing Public Preview: Exchange Online Admin API](https://techcommunity.microsoft.com/blog/exchange/announcing-public-preview-exchange-online-admin-api/4470562) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 
 
 
