@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Admin API パブリック プレビューのご案内"
-date: 2025/11/18
+date: 2025-11-18
 lastupdate: 2026-12-01
 tags: "Exchange Online"
 ---
@@ -25,8 +25,8 @@ Admin API のパブリック プレビューでは、6 つのエンドポイン�
 
 - **OrganizationConfig** — MailTips に関連するテナント全体の設定の参照
 - **AcceptedDomain** — テナントの承認済みドメインと主要なドメイン設定の一覧を取得
-- **Mailbox** — メールボックスのプロパティの参照および**代理送信権限**の管理（表示・更新）
-- **MailboxFolderPermission** — フォルダー単位（受信トレイ、予定表、サブフォルダー）の権限の参照、付与、変更、削除
+- **Mailbox** — メールボックスのプロパティの参照および**代理送信権限**の管理 (表示・更新)
+- **MailboxFolderPermission** — フォルダー単位 (受信トレイ、予定表、サブフォルダー) の権限の参照、付与、変更、削除
 - **DistributionGroupMember** — 配布グループのメンバー一覧の取得
 - **DynamicDistributionGroupMember** — 動的配布グループのメンバー一覧の取得
 
