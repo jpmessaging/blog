@@ -1,13 +1,15 @@
 ---
 title: "Exchange Online Admin API パブリック プレビューのご案内"
 date: 2025/11/18
-lastupdate: 2025/11/18
+lastupdate: 2026-12-01
 tags: "Exchange Online"
 ---
 
 ※ この記事は、[Announcing Public Preview: Exchange Online Admin API](https://techcommunity.microsoft.com/blog/exchange/announcing-public-preview-exchange-online-admin-api/4470562) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft 365 Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 
 
+
+<p style="background: #66FF99;"><strong>2026 年 11 月 30 日更新:</strong> Exchange Online Admin API が一般提供 (GA) になりました。詳細については、<a href="https://learn.microsoft.com/exchange/reference/admin-api-overview">Exchange Online Admin API の概要</a> と <a href="https://learn.microsoft.com/exchange/reference/admin-api-authentication">Exchange Online Admin API の認証と承認</a> をご覧ください。</p>
 
 本日 (2025 年 11 月 17 日現在) 、**Exchange Online Admin API** の**パブリック プレビュー**を開始しました。この API は、REST ベースかつコマンドレット形式の管理インターフェースであり、特定の Exchange 管理シナリオを EWS から移行する場合や、HTTP 経由での自動化ワークフローのモダナイズを支援するために設計されています。
 
@@ -47,5 +49,4 @@ EWS からの移行に関する最新情報は [https://aka.ms/ews1Page](https:/
 
 ## フィードバックの共有
 パブリック プレビュー期間中のご意見・ご要望は重要な役割を果たします。不具合や不足している機能、ご提案などがありましたら、[フィードバック フォーム](https://forms.office.com/r/Zt4fdv7s86) からお知らせください。皆さまからのフィードバックをもとに、一般提供に向けて API やドキュメントの改善を進めてまいります。
-
 
