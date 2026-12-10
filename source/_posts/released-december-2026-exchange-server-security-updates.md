@@ -6,7 +6,7 @@ tags:
 ---
 ※ この記事は、[Released: December 2026 Exchange Server Security Updates](https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 
-**2026 年 12 月 9 日更新:** この記事の FAQ を拡充しました。
+<span class="lia-text-color-6"><strong>更新 (2026 年 12 月 9 日):</strong> 本ブログ記事の FAQ を拡充しました。</span>
 
 Microsoft は、以下の製品で見つかった脆弱性に対応するセキュリティ更新プログラム (SU) をリリースしました。
 
@@ -34,13 +34,13 @@ Microsoft は、以下の製品で見つかった脆弱性に対応するセキ�
 
 利用可能な更新パスは以下のとおりです。
 
-![Exchange SE RTM は 2026 年 12 月の SU をインストールします。恒久的に脆弱な Exchange Server 2016 および 2019 は Exchange SE RTM にアップグレードしてから SU をインストールし、Health Checker で追加の手順が必要か確認します。](december-2026-su.jpg)
+![](december-2026-su.jpg)
 
 - [Exchange Server Health Checker スクリプト](https://aka.ms/ExchangeHealthChecker)を使用して Exchange サーバーのインベントリを作成し、必要な更新プログラムを確認してください。このスクリプトを実行すると、CU、SU、手動対応の適用漏れがある Exchange サーバーを確認できます。
 - セットアップ完了後、サーバーを再起動し、すべての Exchange サービスが正常に起動したことを確認してください。一部のサービスが無効状態の場合は、更新プログラムのインストールが何らかの理由で中断されたことを示しています。詳細については、[この記事](https://learn.microsoft.com/troubleshoot/exchange/client-connectivity/exchange-security-update-issues#services-dont-start-after-su-installation)の「回避策 1」を参照してください。
 - Exchange Server のインストール中やインストール後にエラーが発生した場合は、[SetupAssist スクリプト](https://aka.ms/ExSetupAssist)を実行してください。更新後に正常に動作しない場合は、[失敗した Exchange 累積更新プログラムおよびセキュリティ更新プログラムのインストールを修復する方法](https://aka.ms/ExchangeFAQ)を参照してください。また、[Exchange Server の更新プログラムをインストールしようとしたときに発生するファイル バージョン エラー](https://support.microsoft.com/topic/file-version-error-when-you-try-to-install-exchange-server-november-2024-su-a650da30-f8fb-469d-a449-47396cab0a15)も参照してください。
 
-### 2026 年 12 月に関するよくあるご質問
+### 2026 年 12 月の更新プログラムに関するよくあるご質問
 
 **この記事では .NET Framework の更新プログラムをインストールするよう記載されています。.NET Framework 4.8 を使用している場合、先に .NET 4.8.1 に更新する必要がありますか？**<br />
 [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) は .NET のバージョン 4.8 と 4.8.1 の両方に適用されるため、.NET を 4.8 から 4.8.1 に更新する必要はありません。Windows Server OS ごとの .NET ビルドのサポート状況については、[Exchange のサポート マトリックス](https://learn.microsoft.com/exchange/plan-and-deploy/supportability-matrix#net-framework)に注意してください。
@@ -51,7 +51,7 @@ Microsoft は、以下の製品で見つかった脆弱性に対応するセキ�
 **Exchange サーバーへの Windows Server または .NET の更新プログラムの適用を待つ、または延期することはできますか？**<br />
 2026 年 12 月に Microsoft が公表した脆弱性は、すべて既に公開されています。適用を延期せず、利用可能なすべての更新プログラムを直ちにインストールすることを推奨します。
 
-### よくあるご質問
+### 一般的なよくあるご質問
 
 **組織は Exchange Online とのハイブリッド モードです。何か対応が必要ですか？**<br />
 Exchange Online は既に保護されていますが、管理目的のみで使用している場合も含め、Exchange サーバーにはこの SU をインストールする必要があります。SU のインストール後に認証証明書を変更した場合は、ハイブリッド構成ウィザードを再実行してください。
@@ -72,8 +72,7 @@ Exchange Server 2016 および 2019 は[サポートが終了](/blog/support-for
 
 この記事の更新内容:
 
-- 2026 年 12 月 9 日: 2026 年 12 月に関する FAQ セクションを追加しました。
+- 2026 年 12 月 9 日: 2026 年 12 月の更新プログラムに関するよくあるご質問セクションを追加しました。
 
 この記事は今後更新される可能性があります。更新があった場合は、こちらに記載します (該当する場合)。
 
-Exchange Server チーム
