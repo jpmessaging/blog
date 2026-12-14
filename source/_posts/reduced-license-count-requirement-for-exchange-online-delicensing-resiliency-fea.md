@@ -7,7 +7,7 @@ tags: Exchange Online
 
 ※ この記事は、[Reduced License Count Requirement for Exchange Online Delicensing Resiliency Feature](https://techcommunity.microsoft.com/blog/exchange/reduced-license-count-requirement-for-exchange-online-delicensing-resiliency-fea/4433407) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft 365 Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 
-<p style="background:#66FF99; color:#000000"><b>2026 年 12 月 11 日更新:</b> この機能の制限がさらに引き下げられ、1,000 を超える評価版でない Exchange Online ライセンスを持つテナントが対象になりました。</p>
+**2026 年 12 月 11 日更新:** この機能の制限がさらに引き下げられ、1,000 を超える評価版でない Exchange Online ライセンスを持つテナントが対象になりました。
 
 Exchange Online ライセンス解除レジリエンシーの機能が大幅にアップデートされ、これまで 10,000 を超える評価版でない Exchange Online ライセンスを持つテナントのみが対象だったところ、1,000 を超える評価版でないライセンスを持つテナントにも利用可能となりました。詳細は[意図しないライセンス解除から保護するための Exchange Online ライセンス解除レジリエンシーの導入](/blog/introducing-exchange-online-delicensing-resiliency-to-protect-against-unintended/)をご覧ください。
 
