@@ -1,12 +1,11 @@
 ---
 title: "2026 年 12 月の Exchange Server セキュリティ更新プログラムが公開されました"
 date: 2026-12-10 10:07
+lastupdate: 2026-12-14
 tags:
 - Exchange
 ---
 ※ この記事は、[Released: December 2026 Exchange Server Security Updates](https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
-
-<span class="lia-text-color-6"><strong>更新 (2026 年 12 月 9 日):</strong> 本ブログ記事の FAQ を拡充しました。</span>
 
 Microsoft は、以下の製品で見つかった脆弱性に対応するセキュリティ更新プログラム (SU) をリリースしました。
 
@@ -15,6 +14,7 @@ Microsoft は、以下の製品で見つかった脆弱性に対応するセキ�
 以下の Exchange Server のバージョン向けに SU が提供されています。
 
 - [Exchange SE RTM](https://www.microsoft.com/en-us/download/details.aspx?id=108934)
+- [Exchange SE CU1](https://www.microsoft.com/en-us/download/details.aspx?id=108947)
 
 2026 年 12 月の SU は、セキュリティ パートナーから責任を持って報告された脆弱性や、Microsoft の内部プロセスで発見された脆弱性に対応しています。
 
@@ -28,13 +28,13 @@ Microsoft は、以下の製品で見つかった脆弱性に対応するセキ�
 
 ### 重要: Windows Server と .NET の更新プログラムも確認してインストールしてください
 
-オンプレミス環境を完全に最新の状態に保つために、Windows Server の更新プログラムも定期的にインストールしてください。たとえば、2026 年 12 月のリリース サイクルでは、Exchange に影響する可能性がある Windows Server の脆弱性を説明する CVE ([CVE-2026-135353](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353)) と、すべての Exchange サーバーにインストールすべき .NET の更新プログラム (詳細は [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) を参照) があります。
+オンプレミス環境を完全に最新の状態に保つために、Windows Server の更新プログラムも定期的にインストールしてください。たとえば、2026 年 12 月のリリース サイクルでは、Exchange に影響する可能性がある Windows Server の脆弱性を説明する CVE ([CVE-2026-135353](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353)) と、すべての Exchange サーバーにインストールすべき .NET の更新プログラム (詳細は [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) を参照)、および IIS の更新プログラム (詳細は [CVE-2026-105519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) を参照) があります。
 
 ### 更新プログラムのインストール
 
 利用可能な更新パスは以下のとおりです。
 
-![](december-2026-su.jpg)
+![](Dec2026SUwCU1.jpg)
 
 - [Exchange Server Health Checker スクリプト](https://aka.ms/ExchangeHealthChecker)を使用して Exchange サーバーのインベントリを作成し、必要な更新プログラムを確認してください。このスクリプトを実行すると、CU、SU、手動対応の適用漏れがある Exchange サーバーを確認できます。
 - セットアップ完了後、サーバーを再起動し、すべての Exchange サービスが正常に起動したことを確認してください。一部のサービスが無効状態の場合は、更新プログラムのインストールが何らかの理由で中断されたことを示しています。詳細については、[この記事](https://learn.microsoft.com/troubleshoot/exchange/client-connectivity/exchange-security-update-issues#services-dont-start-after-su-installation)の「回避策 1」を参照してください。
@@ -68,10 +68,11 @@ SU は累積的です。SU でサポートされている CU を実行してい�
 **組織では引き続き Exchange Server 2016 または 2019 を使用しています。2026 年 10 月以降、これらのバージョンの更新プログラムや脆弱性に関する記載がありません。脆弱性はないということでしょうか？**<br />
 Exchange Server 2016 および 2019 は[サポートが終了](/blog/support-for-exchange-server-2016-and-exchange-server-2019-ends-today/)しており、[第 2 期 ESU プログラム](/blog/announcing-period-2-exchange-20162019-extended-security-update-esu-program/)も終了しました。このため、脆弱性の検証は行われず、更新プログラムもリリースされません。これらのバージョンを使用している場合、恒久的に脆弱な状態にあるものとして、直ちに[組織を Exchange Server SE にアップグレード](/blog/Upgrading-your-organization-from-current-versions-to-Exchange-Server-SE/)してください。
 
-本記事の公開時点では、関連ドキュメントが完全には公開されていない場合があります。
+<P style="background: #F0F0F0">この記事の公開時点では、ドキュメントのすべてが利用可能になっていない場合があります。</P>
 
 この記事の更新内容:
-
+- 2026 年 12 月 10 日: Windows Server を完全に最新の状態に保つため、IIS の脆弱性に関する参照情報を追加しました。
+-2026 年 12 月 10 日: 本記事に Exchange SE CU1 の 2026 年 12 月の更新プログラムを追加しました。
 - 2026 年 12 月 9 日: 2026 年 12 月の更新プログラムに関するよくあるご質問セクションを追加しました。
 
 この記事は今後更新される可能性があります。更新があった場合は、こちらに記載します (該当する場合)。

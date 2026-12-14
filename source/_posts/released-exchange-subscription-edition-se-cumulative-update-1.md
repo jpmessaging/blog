@@ -1,6 +1,6 @@
 ---
 title: "Exchange Server SE の CU1 が公開されました"
-date: 2026-12-13 23:41
+date: 2026-12-14
 tags:
 - Exchange
 ---
@@ -11,7 +11,7 @@ tags:
 
 Exchange SE CU1 には、新機能、お客様から報告された問題に対する修正、およびこれまでにリリースされたセキュリティ更新プログラム (SU) が含まれています。
 
-CU1 には、Exchange SE の初回リリース以降、2026 年 10 月までに提供されたセキュリティ関連の変更が含まれています。完全に最新の状態にするには、CU1 のインストール後に [Exchange SE CU1 向けの最新の SU](https://learn.microsoft.com/exchange/new-features/build-numbers-and-release-dates#exchange-server-se) をインストールしてください。
+<P style="background: #F0F0F0">CU1 には、Exchange SE の初回リリース以降、2026 年 10 月までに提供されたセキュリティ関連の変更が含まれています。完全に最新の状態にするには、CU1 のインストール後に<a href="https://learn.microsoft.com/exchange/new-features/build-numbers-and-release-dates#exchange-server-se">Exchange SE CU1 向けの最新の SU</a>をインストールしてください。</P>
 
 修正内容の一覧は CU1 の KB 記事に記載されていますが、ここでは CU1 に含まれる重要な変更点も紹介します。
 

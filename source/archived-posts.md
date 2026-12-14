@@ -20,6 +20,14 @@ alias:
 - セルフサービス サインアップで登録されたドメインの対処方法/index.html
 - Notice-of-Changes-to-Malware-Sample-Submission-Methods/index.html
 - マルウェア検体の提出方法の変更のお知らせ/index.html
+- Managing-Office-365-Licenses/index.html
+- Office 365 のライセンス管理/index.html
+- How-to-Hide-Office-365-Tiles/index.html
+- Office 365 タイルの非表示方法/index.html
+- Introduction-to-Export-Office365LicenseStatus/index.html
+- Export-Office365LicenseStatus のご紹介/index.html
+- About-Actions-to-Take-When-Your-Account-is-Compromised/index.html
+- アカウントを乗っ取られた際の対応について/index.html
 ---
 
 アクセスされた記事は公開を終了しました。
