@@ -5,7 +5,7 @@ lastupdate: 2026-12-14
 tags: Exchange Online
 ---
 
-※ この記事は、[Reduced License Count Requirement for Exchange Online Delicensing Resiliency Feature](https://techcommunity.microsoft.com/blog/exchange/reduced-license-count-requirement-for-exchange-online-delicensing-resiliency-fea/4433407) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft 365 Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
+※ この記事は、[Reduced License Count Requirement for Exchange Online Delicensing Resiliency Feature](https://techcommunity.microsoft.com/blog/exchange/reduced-license-count-requirement-for-exchange-online-delicensing-resiliency-fea/4433407) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 
 **2026 年 12 月 11 日更新:** この機能の制限がさらに引き下げられ、1,000 を超える評価版でない Exchange Online ライセンスを持つテナントが対象になりました。
 
