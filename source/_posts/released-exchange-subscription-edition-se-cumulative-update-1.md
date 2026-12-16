@@ -1,6 +1,7 @@
 ---
 title: "Exchange Server SE の CU1 が公開されました"
 date: 2026-12-14
+lastupdate: 2026-12-16
 tags:
 - Exchange
 ---
@@ -14,6 +15,8 @@ Exchange SE CU1 には、新機能、お客様から報告された問題に対�
 <P style="background: #F0F0F0">CU1 には、Exchange SE の初回リリース以降、2026 年 10 月までに提供されたセキュリティ関連の変更が含まれています。完全に最新の状態にするには、CU1 のインストール後に<a href="https://learn.microsoft.com/exchange/new-features/build-numbers-and-release-dates#exchange-server-se">Exchange SE CU1 向けの最新の SU</a>をインストールしてください。</P>
 
 修正内容の一覧は CU1 の KB 記事に記載されていますが、ここでは CU1 に含まれる重要な変更点も紹介します。
+
+**2026 年 12 月 15 日の更新:** Exchange Server 2019 CU15 または Exchange Server SE RTM から Exchange Server SE CU1 にアップグレードする場合、PrepareAD の実行が必要ですが、PrepareSchema の実行は不要です。詳細については、[こちら](https://learn.microsoft.com/exchange/plan-and-deploy/prepare-ad-and-domains)を参照してください。
 
 #### Exchange SE CU1 以降、専用の新しいプロダクト キーが必要
 
