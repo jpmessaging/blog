@@ -41,7 +41,7 @@ MOERA ドメインの利用状況に応じて、以下の対応を行う必要�
 
 ## 既知の MOERA ドメイン利用シナリオ
 
-[Change Optics Report](/blog/the-change-optics-report-is-now-generally-available-in-exchange-online/) を使用すると、onmicrosoft.com の外部トラフィック (OMC) を確認し、onmicrosoft.com アドレスから外部に送信されているメッセージを特定できます。MOERA ドメインがプライマリ SMTP アドレスの場合に通常のメール クライアントから送信されるもののほか、注意すべき既知の利用シナリオは以下のとおりです:
+[変更可視化レポート](/blog/the-change-optics-report-is-now-generally-available-in-exchange-online/) を使用すると、onmicrosoft.com の外部トラフィック (OMC) を確認し、onmicrosoft.com アドレスから外部に送信されているメッセージを特定できます。MOERA ドメインがプライマリ SMTP アドレスの場合に通常のメール クライアントから送信されるもののほか、注意すべき既知の利用シナリオは以下のとおりです:
 
 - 会議の転送通知は、外部ポストマスター アドレスが設定されている場合、そのアドレスから送信されます。問題を避けるために、テナントに外部ポストマスター アドレスが設定されており、カスタム ドメインを使用していることを確認してください。設定されていない場合は、テナントの既定の承認済みドメインが使用されるため、これもカスタム ドメインに設定すべき理由のひとつです。
 - Sender Rewriting Scheme (SRS) は、デフォルト ドメインとして設定されている場合、MOERA ドメインをフォールバックとして使用することがあります。これを回避するには、既定のドメインを変更する必要があります。([Microsoft 365 の Sender Rewriting Scheme (SRS)](https://learn.microsoft.com/exchange/reference/sender-rewriting-scheme))
