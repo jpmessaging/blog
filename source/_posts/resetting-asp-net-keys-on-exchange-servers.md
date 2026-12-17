@@ -10,7 +10,7 @@ tags:
 
 Exchange Server の管理者が [Exchange の Web アプリケーションで使用される ASP.NET キー](https://www.microsoft.com/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys/)をローテーションするための新しいスクリプト、[Reset-ExchangeAspNetKeys.ps1](https://microsoft.github.io/CSS-Exchange/Security/Reset-ExchangeAspNetKeys/) が公開されましたので、お知らせします。
 
-ASP.NET キーは、ViewState を含む Web アプリケーションで使用されるデータの保護に役立ちます。たとえば、セキュリティの脆弱性が悪用され、Exchange Server のレジストリやファイルに不正アクセスよってキーが漏えいした場合、管理者は根本的な脆弱性に対処した後、キーを新しいものに更新する必要が生じることがあります。この新しいスクリプトは、管理された一貫性のある方法でこの操作を実行できるようにします。
+ASP.NET キーは、ViewState を含む Web アプリケーションで使用されるデータの保護に役立ちます。たとえば、セキュリティの脆弱性が悪用され、Exchange Server のレジストリやファイルへの不正アクセスによってキーが漏えいした場合、管理者は根本的な脆弱性に対処した後、キーを新しいものに更新する必要が生じることがあります。この新しいスクリプトは、管理された一貫性のある方法でこの操作を実行できるようにします。
 
 ### スクリプトの機能
 
