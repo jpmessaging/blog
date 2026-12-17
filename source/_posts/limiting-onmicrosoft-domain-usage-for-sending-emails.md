@@ -4,7 +4,7 @@ date: 2025-08-21 14:00:00
 lastupdate: 2026-12-17
 tags: Exchange Online
 ---
-※ この記事は、[Limiting Onmicrosoft Domain Usage for Sending Emails](https://techcommunity.microsoft.com/blog/exchange/limiting-onmicrosoft-domain-usage-for-sending-emails/4446167) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft 365 Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
+※ この記事は、[Limiting Onmicrosoft Domain Usage for Sending Emails](https://techcommunity.microsoft.com/blog/exchange/limiting-onmicrosoft-domain-usage-for-sending-emails/4446167) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 ## メール用 MOERA ドメイン
 
 Microsoft 365 で新しいテナントを作成すると、*onmicrosoft.com* (または *onmicrosoft.de* などのようなデフォルト ドメイン) が自動的に提供されます。これらの MOERA (Microsoft Online Email Routing Address) ドメインにより、すぐに接続やユーザー作成が可能となります。新しいテナントの迅速な開始やテストには有効ですが、今後のブランド認知や管理性の向上のためには、独自のカスタム ドメインを追加することが推奨されます。MOERA ドメインを「プライマリ ドメイン」として使い続けると、重大な課題に直面する可能性があります。
