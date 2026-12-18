@@ -1,13 +1,15 @@
 ---
 title: クロステナントの空き時間情報、メール ヒント、予定表共有の管理がクロステナント アクセス ポリシーへ移行
 date: 2026-08-10 15:00
-lastupdate: 2026-12-13
+lastupdate: 2026-12-18
 tags:
 - Exchange Online
 ---
 ※ この記事は、[Cross-tenant Free/Busy, MailTips, and Calendar Sharing are moving to Cross-Tenant Access Policy](https://techcommunity.microsoft.com/blog/exchange/cross-tenant-freebusy-mailtips-and-calendar-sharing-are-moving-to-cross-tenant-a/4545169) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 
 <p style="background: #f5ff66ed;"><strong>2026/12/10 更新:</strong> このブログ記事で説明している機能は、まだ完全には利用できる状態ではありません。利用可能予定日については、以下の<strong>クロステナント アクセス ポリシーの展開スケジュール</strong>表をご確認ください。</p>
+
+<p style="background: #f5ff66ed;"><strong>2026/12/17 更新:</strong> 「クロステナント アクセス ポリシーの展開スケジュール」セクションの展開スケジュールを更新しました。</p>
 
 他の Microsoft 365 組織との間で空き時間情報、メール ヒント、予定表を共有している場合は、今後予定されている変更について確認し、事前に対応を計画する必要があります。一方、このような組織間共有をご利用でない場合は、最初の 2 つのセクションをご確認いただくだけで十分です。この記事では、[Exchange Online EWS: 廃止期限が迫っています](https://jpmessaging.github.io/blog/exchange-online-ews-your-time-is-almost-up/) に伴って何が変わるのか、従来の仕組みが新しい Microsoft 365 クロステナント アクセス ポリシーのモデルにどのように置き換わるのか、利用中のテナントが影響を受けるかを確認する方法、そして必要な対応について説明します。正式なお知らせはメッセージ センターの [**MC1446796**](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1446796) に掲載されていますが、本記事ではその内容をより分かりやすく補足し、MC1446796 の投稿だけでは伝えきれなかった背景も含めて説明します。
 
@@ -86,8 +88,8 @@ Get-AvailabilityAddressSpace | Format-List ForestName, AccessMethod
 | --- | --- | --- |
 | **Worldwide** | 2026 年 8 月 | 完了 |
 | **GCC** | 2026 年 9 月 | 完了 |
-| **GCC High** | 2026 年 9 月 | 展開一時停止中 |
-| **DoD** | 2026 年 9 月 | 展開一時停止中 |
+| **GCC High** | 2026 年 9 月 | 2027 年 1 月 |
+| **DoD** | 2026 年 9 月 | 2027 年 1 月 |
 
 メール ヒントの場合:
 
@@ -95,17 +97,17 @@ Get-AvailabilityAddressSpace | Format-List ForestName, AccessMethod
 | --- | --- | --- |
 | **Worldwide** | 2026 年 8 月 | 完了 |
 | **GCC** | 2026 年 9 月 | 完了 |
-| **GCC High** | 2026 年 9 月 | 展開一時停止中 |
-| **DoD** | 2026 年 9 月 | 展開一時停止中 |
+| **GCC High** | 2026 年 9 月 | 2027 年 1 月 |
+| **DoD** | 2026 年 9 月 | 2027 年 1 月 |
 
 予定表共有の場合:
 
 | **環境** | **展開開始** | **完了予定** |
 | --- | --- | --- |
 | **Worldwide** | 2026 年 8 月 | 完了 |
-| **GCC** | 2026 年 9 月 | 展開一時停止中 |
-| **GCC High** | 2026 年 9 月 | 展開一時停止中 |
-| **DoD** | 2026 年 9 月 | 展開一時停止中 |
+| **GCC** | 2026 年 9 月 | 完了 |
+| **GCC High** | 2026 年 9 月 | 2027 年 1 月 |
+| **DoD** | 2026 年 9 月 | 2027 年 1 月 |
 
 ### 何も対応しなかった場合の影響
 
