@@ -1,13 +1,14 @@
 ---
 title: "Exchange Online の Message Trace 保持期間カスタマイズ機能が一般提供開始"
 date: 2026-12-16 08:40
+lastupdate: 2026-12-21
 tags:
 - Exchange Online
 ---
 
 ※ この記事は、[Announcing general availability of customized Message Trace retention in Exchange Online](https://techcommunity.microsoft.com/blog/exchange/announcing-general-availability-of-customized-message-trace-retention-in-exchang/4581133) の抄訳です。最新の情報はリンク先をご確認ください。この記事は Microsoft Copilot および GitHub Copilot を使用して抄訳版の作成が行われています。
 
-Exchange Online のカスタマイズされた Message Trace 保持期間は、<strong>2026 年 12 月 30 日 </strong> に一般提供されます。この機能を使うと、特定の規制要件やコンプライアンス要件への対応が必要な組織は、テナントの Message Trace データの保持期間を短縮できるようになります。
+Exchange Online のカスタマイズされた Message Trace 保持期間は、<del><strong>2026 年 12 月 30 日</strong></del> <strong>2027 年 1 月 8 日</strong> に一般提供されます。この機能を使うと、特定の規制要件やコンプライアンス要件への対応が必要な組織は、テナントの Message Trace データの保持期間を短縮できるようになります。
 
 ## この機能の利用対象となる組織
 
