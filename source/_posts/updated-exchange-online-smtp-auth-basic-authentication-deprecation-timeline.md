@@ -3,6 +3,7 @@ title: >
  Exchange Online における SMTP AUTH 基本認証廃止スケジュールの更新のご案内
 date: 2026-01-28 12:00:00
 lastupdate: 2026-12-25
+permalink: Updated-Exchange-Online-SMTP-AUTH-Basic-Authentication-Deprecation-Timeline/
 tags: Exchange Online
 categories:
 ---
